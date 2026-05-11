@@ -1,0 +1,584 @@
+{
+  "generatedAt": "2026-05-11T09:32:46.952Z",
+  "provider": "Microsoft Edge TTS",
+  "model": "edge-online-tts",
+  "voice": "ja-JP-NanamiNeural",
+  "files": {
+    "basics-001": {
+      "normal": "audios/basics-001.mp3",
+      "input": "はい"
+    },
+    "basics-002": {
+      "normal": "audios/basics-002.mp3",
+      "input": "いいえ"
+    },
+    "basics-003": {
+      "normal": "audios/basics-003.mp3",
+      "input": "お願いします"
+    },
+    "basics-004": {
+      "normal": "audios/basics-004.mp3",
+      "input": "ありがとうございます"
+    },
+    "basics-005": {
+      "normal": "audios/basics-005.mp3",
+      "input": "すみません"
+    },
+    "basics-006": {
+      "normal": "audios/basics-006.mp3",
+      "input": "わかりません"
+    },
+    "basics-007": {
+      "normal": "audios/basics-007.mp3",
+      "input": "少しわかります"
+    },
+    "basics-008": {
+      "normal": "audios/basics-008.mp3",
+      "input": "もっとゆっくり話してください"
+    },
+    "basics-009": {
+      "normal": "audios/basics-009.mp3",
+      "input": "もう一度言ってください"
+    },
+    "basics-010": {
+      "normal": "audios/basics-010.mp3",
+      "input": "英語を話せますか"
+    },
+    "basics-011": {
+      "normal": "audios/basics-011.mp3",
+      "input": "スペインから来ました"
+    },
+    "basics-012": {
+      "normal": "audios/basics-012.mp3",
+      "input": "旅行中です"
+    },
+    "basics-013": {
+      "normal": "audios/basics-013.mp3",
+      "input": "いくらですか"
+    },
+    "basics-014": {
+      "normal": "audios/basics-014.mp3",
+      "input": "大丈夫です"
+    },
+    "basics-015": {
+      "normal": "audios/basics-015.mp3",
+      "input": "ちょっと待ってください"
+    },
+    "basics-016": {
+      "normal": "audios/basics-016.mp3",
+      "input": "手伝ってもらえますか"
+    },
+    "courtesy-001": {
+      "normal": "audios/courtesy-001.mp3",
+      "input": "おはようございます"
+    },
+    "courtesy-002": {
+      "normal": "audios/courtesy-002.mp3",
+      "input": "こんにちは"
+    },
+    "courtesy-003": {
+      "normal": "audios/courtesy-003.mp3",
+      "input": "こんばんは"
+    },
+    "courtesy-004": {
+      "normal": "audios/courtesy-004.mp3",
+      "input": "はじめまして"
+    },
+    "courtesy-005": {
+      "normal": "audios/courtesy-005.mp3",
+      "input": "よろしくお願いします"
+    },
+    "courtesy-006": {
+      "normal": "audios/courtesy-006.mp3",
+      "input": "ご迷惑をおかけします"
+    },
+    "courtesy-007": {
+      "normal": "audios/courtesy-007.mp3",
+      "input": "大丈夫です"
+    },
+    "courtesy-008": {
+      "normal": "audios/courtesy-008.mp3",
+      "input": "手伝ってくれてありがとうございます"
+    },
+    "courtesy-009": {
+      "normal": "audios/courtesy-009.mp3",
+      "input": "すみません、間違えました"
+    },
+    "courtesy-010": {
+      "normal": "audios/courtesy-010.mp3",
+      "input": "また後で"
+    },
+    "courtesy-011": {
+      "normal": "audios/courtesy-011.mp3",
+      "input": "良い一日を"
+    },
+    "courtesy-012": {
+      "normal": "audios/courtesy-012.mp3",
+      "input": "とてもいいです"
+    },
+    "hotel-001": {
+      "normal": "audios/hotel-001.mp3",
+      "input": "予約しています"
+    },
+    "hotel-002": {
+      "normal": "audios/hotel-002.mp3",
+      "input": "名前は田中です"
+    },
+    "hotel-003": {
+      "normal": "audios/hotel-003.mp3",
+      "input": "チェックインできますか"
+    },
+    "hotel-004": {
+      "normal": "audios/hotel-004.mp3",
+      "input": "ここに荷物を預けられますか"
+    },
+    "hotel-005": {
+      "normal": "audios/hotel-005.mp3",
+      "input": "チェックアウトは何時ですか"
+    },
+    "hotel-006": {
+      "normal": "audios/hotel-006.mp3",
+      "input": "鍵が使えません"
+    },
+    "hotel-007": {
+      "normal": "audios/hotel-007.mp3",
+      "input": "お湯が出ません"
+    },
+    "hotel-008": {
+      "normal": "audios/hotel-008.mp3",
+      "input": "エアコンが動きません"
+    },
+    "hotel-009": {
+      "normal": "audios/hotel-009.mp3",
+      "input": "タクシーを呼んでもらえますか"
+    },
+    "hotel-010": {
+      "normal": "audios/hotel-010.mp3",
+      "input": "朝食は含まれていますか"
+    },
+    "hotel-011": {
+      "normal": "audios/hotel-011.mp3",
+      "input": "タオルをもう一枚ください"
+    },
+    "hotel-012": {
+      "normal": "audios/hotel-012.mp3",
+      "input": "部屋の掃除をお願いします"
+    },
+    "hotel-013": {
+      "normal": "audios/hotel-013.mp3",
+      "input": "コインランドリーはどこですか"
+    },
+    "hotel-014": {
+      "normal": "audios/hotel-014.mp3",
+      "input": "カードで払えますか"
+    },
+    "hotel-015": {
+      "normal": "audios/hotel-015.mp3",
+      "input": "夕方までこれを預けられますか"
+    },
+    "transport-001": {
+      "normal": "audios/transport-001.mp3",
+      "input": "駅はどこですか"
+    },
+    "transport-002": {
+      "normal": "audios/transport-002.mp3",
+      "input": "東京に行きたいです"
+    },
+    "transport-003": {
+      "normal": "audios/transport-003.mp3",
+      "input": "何番乗り場ですか"
+    },
+    "transport-004": {
+      "normal": "audios/transport-004.mp3",
+      "input": "この電車は東京に行きますか"
+    },
+    "transport-005": {
+      "normal": "audios/transport-005.mp3",
+      "input": "乗り換えが必要ですか"
+    },
+    "transport-006": {
+      "normal": "audios/transport-006.mp3",
+      "input": "切符はどこで買えますか"
+    },
+    "transport-007": {
+      "normal": "audios/transport-007.mp3",
+      "input": "東京までの切符を一枚ください"
+    },
+    "transport-008": {
+      "normal": "audios/transport-008.mp3",
+      "input": "何時に出ますか"
+    },
+    "transport-009": {
+      "normal": "audios/transport-009.mp3",
+      "input": "何時に着きますか"
+    },
+    "transport-010": {
+      "normal": "audios/transport-010.mp3",
+      "input": "この席は空いていますか"
+    },
+    "transport-011": {
+      "normal": "audios/transport-011.mp3",
+      "input": "指定席を予約しています"
+    },
+    "transport-012": {
+      "normal": "audios/transport-012.mp3",
+      "input": "遅れていますか"
+    },
+    "transport-013": {
+      "normal": "audios/transport-013.mp3",
+      "input": "出口はどこですか"
+    },
+    "transport-014": {
+      "normal": "audios/transport-014.mp3",
+      "input": "ICカードをチャージしたいです"
+    },
+    "transport-015": {
+      "normal": "audios/transport-015.mp3",
+      "input": "着いたら教えてもらえますか"
+    },
+    "transport-016": {
+      "normal": "audios/transport-016.mp3",
+      "input": "バス停はどこですか"
+    },
+    "transport-017": {
+      "normal": "audios/transport-017.mp3",
+      "input": "タクシーに乗りたいです"
+    },
+    "restaurant-001": {
+      "normal": "audios/restaurant-001.mp3",
+      "input": "二人です"
+    },
+    "restaurant-002": {
+      "normal": "audios/restaurant-002.mp3",
+      "input": "予約しています"
+    },
+    "restaurant-003": {
+      "normal": "audios/restaurant-003.mp3",
+      "input": "メニューを見せてください"
+    },
+    "restaurant-004": {
+      "normal": "audios/restaurant-004.mp3",
+      "input": "おすすめは何ですか"
+    },
+    "restaurant-005": {
+      "normal": "audios/restaurant-005.mp3",
+      "input": "これをお願いします"
+    },
+    "restaurant-006": {
+      "normal": "audios/restaurant-006.mp3",
+      "input": "水をください"
+    },
+    "restaurant-007": {
+      "normal": "audios/restaurant-007.mp3",
+      "input": "肉なしでお願いします"
+    },
+    "restaurant-008": {
+      "normal": "audios/restaurant-008.mp3",
+      "input": "卵アレルギーがあります"
+    },
+    "restaurant-009": {
+      "normal": "audios/restaurant-009.mp3",
+      "input": "生の魚が入っていますか"
+    },
+    "restaurant-010": {
+      "normal": "audios/restaurant-010.mp3",
+      "input": "辛いものは食べられません"
+    },
+    "restaurant-011": {
+      "normal": "audios/restaurant-011.mp3",
+      "input": "とてもおいしいです"
+    },
+    "restaurant-012": {
+      "normal": "audios/restaurant-012.mp3",
+      "input": "お会計をお願いします"
+    },
+    "restaurant-013": {
+      "normal": "audios/restaurant-013.mp3",
+      "input": "別々に払えますか"
+    },
+    "restaurant-014": {
+      "normal": "audios/restaurant-014.mp3",
+      "input": "持ち帰りできますか"
+    },
+    "restaurant-015": {
+      "normal": "audios/restaurant-015.mp3",
+      "input": "今入れますか"
+    },
+    "restaurant-016": {
+      "normal": "audios/restaurant-016.mp3",
+      "input": "どのくらい待ちますか"
+    },
+    "restaurant-017": {
+      "normal": "audios/restaurant-017.mp3",
+      "input": "英語のメニューはありますか"
+    },
+    "attractions-001": {
+      "normal": "audios/attractions-001.mp3",
+      "input": "チケットはどこで買えますか"
+    },
+    "attractions-002": {
+      "normal": "audios/attractions-002.mp3",
+      "input": "大人一枚ください"
+    },
+    "attractions-003": {
+      "normal": "audios/attractions-003.mp3",
+      "input": "今日は開いていますか"
+    },
+    "attractions-004": {
+      "normal": "audios/attractions-004.mp3",
+      "input": "何時に閉まりますか"
+    },
+    "attractions-005": {
+      "normal": "audios/attractions-005.mp3",
+      "input": "学生割引はありますか"
+    },
+    "attractions-006": {
+      "normal": "audios/attractions-006.mp3",
+      "input": "写真を撮ってもいいですか"
+    },
+    "attractions-007": {
+      "normal": "audios/attractions-007.mp3",
+      "input": "写真はだめですか"
+    },
+    "attractions-008": {
+      "normal": "audios/attractions-008.mp3",
+      "input": "入口はどこですか"
+    },
+    "attractions-009": {
+      "normal": "audios/attractions-009.mp3",
+      "input": "出口はどこですか"
+    },
+    "attractions-010": {
+      "normal": "audios/attractions-010.mp3",
+      "input": "見学はどのくらいかかりますか"
+    },
+    "attractions-011": {
+      "normal": "audios/attractions-011.mp3",
+      "input": "オーディオガイドはありますか"
+    },
+    "attractions-012": {
+      "normal": "audios/attractions-012.mp3",
+      "input": "コインロッカーはありますか"
+    },
+    "attractions-013": {
+      "normal": "audios/attractions-013.mp3",
+      "input": "パスに含まれていますか"
+    },
+    "attractions-014": {
+      "normal": "audios/attractions-014.mp3",
+      "input": "案内所はどこですか"
+    },
+    "reservations-001": {
+      "normal": "audios/reservations-001.mp3",
+      "input": "予約をしたいです"
+    },
+    "reservations-002": {
+      "normal": "audios/reservations-002.mp3",
+      "input": "二人です"
+    },
+    "reservations-003": {
+      "normal": "audios/reservations-003.mp3",
+      "input": "明日お願いします"
+    },
+    "reservations-004": {
+      "normal": "audios/reservations-004.mp3",
+      "input": "今夜お願いします"
+    },
+    "reservations-005": {
+      "normal": "audios/reservations-005.mp3",
+      "input": "七時にお願いします"
+    },
+    "reservations-006": {
+      "normal": "audios/reservations-006.mp3",
+      "input": "空きはありますか"
+    },
+    "reservations-007": {
+      "normal": "audios/reservations-007.mp3",
+      "input": "予約を変更したいです"
+    },
+    "reservations-008": {
+      "normal": "audios/reservations-008.mp3",
+      "input": "予約をキャンセルしたいです"
+    },
+    "reservations-009": {
+      "normal": "audios/reservations-009.mp3",
+      "input": "十分遅れます"
+    },
+    "reservations-010": {
+      "normal": "audios/reservations-010.mp3",
+      "input": "確認してもらえますか"
+    },
+    "reservations-011": {
+      "normal": "audios/reservations-011.mp3",
+      "input": "予約番号は何ですか"
+    },
+    "reservations-012": {
+      "normal": "audios/reservations-012.mp3",
+      "input": "電話番号が必要ですか"
+    },
+    "directions-001": {
+      "normal": "audios/directions-001.mp3",
+      "input": "トイレはどこですか"
+    },
+    "directions-002": {
+      "normal": "audios/directions-002.mp3",
+      "input": "近いですか"
+    },
+    "directions-003": {
+      "normal": "audios/directions-003.mp3",
+      "input": "遠いですか"
+    },
+    "directions-004": {
+      "normal": "audios/directions-004.mp3",
+      "input": "まっすぐ行ってください"
+    },
+    "directions-005": {
+      "normal": "audios/directions-005.mp3",
+      "input": "右です"
+    },
+    "directions-006": {
+      "normal": "audios/directions-006.mp3",
+      "input": "左です"
+    },
+    "directions-007": {
+      "normal": "audios/directions-007.mp3",
+      "input": "地図で教えてもらえますか"
+    },
+    "directions-008": {
+      "normal": "audios/directions-008.mp3",
+      "input": "歩いてどのくらいかかりますか"
+    },
+    "directions-009": {
+      "normal": "audios/directions-009.mp3",
+      "input": "道に迷いました"
+    },
+    "directions-010": {
+      "normal": "audios/directions-010.mp3",
+      "input": "一番いいルートはどれですか"
+    },
+    "directions-011": {
+      "normal": "audios/directions-011.mp3",
+      "input": "近くにトイレはありますか"
+    },
+    "directions-012": {
+      "normal": "audios/directions-012.mp3",
+      "input": "この住所を探しています"
+    },
+    "directions-013": {
+      "normal": "audios/directions-013.mp3",
+      "input": "書いてもらえますか"
+    },
+    "shopping-001": {
+      "normal": "audios/shopping-001.mp3",
+      "input": "これはいくらですか"
+    },
+    "shopping-002": {
+      "normal": "audios/shopping-002.mp3",
+      "input": "他の色はありますか"
+    },
+    "shopping-003": {
+      "normal": "audios/shopping-003.mp3",
+      "input": "他のサイズはありますか"
+    },
+    "shopping-004": {
+      "normal": "audios/shopping-004.mp3",
+      "input": "試着できますか"
+    },
+    "shopping-005": {
+      "normal": "audios/shopping-005.mp3",
+      "input": "これを買います"
+    },
+    "shopping-006": {
+      "normal": "audios/shopping-006.mp3",
+      "input": "見ているだけです"
+    },
+    "shopping-007": {
+      "normal": "audios/shopping-007.mp3",
+      "input": "カードは使えますか"
+    },
+    "shopping-008": {
+      "normal": "audios/shopping-008.mp3",
+      "input": "現金は使えますか"
+    },
+    "shopping-009": {
+      "normal": "audios/shopping-009.mp3",
+      "input": "袋が必要です"
+    },
+    "shopping-010": {
+      "normal": "audios/shopping-010.mp3",
+      "input": "袋はいりません"
+    },
+    "shopping-011": {
+      "normal": "audios/shopping-011.mp3",
+      "input": "プレゼント用に包んでもらえますか"
+    },
+    "shopping-012": {
+      "normal": "audios/shopping-012.mp3",
+      "input": "レジはどこですか"
+    },
+    "shopping-013": {
+      "normal": "audios/shopping-013.mp3",
+      "input": "レシートをください"
+    },
+    "shopping-014": {
+      "normal": "audios/shopping-014.mp3",
+      "input": "これは免税できますか"
+    },
+    "health-001": {
+      "normal": "audios/health-001.mp3",
+      "input": "助けてください"
+    },
+    "health-002": {
+      "normal": "audios/health-002.mp3",
+      "input": "救急車を呼んでください"
+    },
+    "health-003": {
+      "normal": "audios/health-003.mp3",
+      "input": "警察を呼んでください"
+    },
+    "health-004": {
+      "normal": "audios/health-004.mp3",
+      "input": "ここが痛いです"
+    },
+    "health-005": {
+      "normal": "audios/health-005.mp3",
+      "input": "具合が悪いです"
+    },
+    "health-006": {
+      "normal": "audios/health-006.mp3",
+      "input": "熱があります"
+    },
+    "health-007": {
+      "normal": "audios/health-007.mp3",
+      "input": "卵アレルギーがあります"
+    },
+    "health-008": {
+      "normal": "audios/health-008.mp3",
+      "input": "薬局が必要です"
+    },
+    "health-009": {
+      "normal": "audios/health-009.mp3",
+      "input": "病院はどこですか"
+    },
+    "health-010": {
+      "normal": "audios/health-010.mp3",
+      "input": "パスポートをなくしました"
+    },
+    "health-011": {
+      "normal": "audios/health-011.mp3",
+      "input": "泥棒に遭いました"
+    },
+    "health-012": {
+      "normal": "audios/health-012.mp3",
+      "input": "スペイン大使館に連絡したいです"
+    },
+    "health-013": {
+      "normal": "audios/health-013.mp3",
+      "input": "薬が必要です"
+    },
+    "health-014": {
+      "normal": "audios/health-014.mp3",
+      "input": "ホテルに電話してもらえますか"
+    }
+  }
+}

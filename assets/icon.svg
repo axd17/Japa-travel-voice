@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Icono Japones de Viaje">
+  <rect width="512" height="512" rx="96" fill="#0f5f6f"/>
+  <circle cx="256" cy="206" r="104" fill="#e74f3d"/>
+  <path fill="#f7f4ec" d="M121 319c39 39 84 58 135 58s96-19 135-58v46c-38 32-83 48-135 48s-97-16-135-48v-46Z"/>
+  <path fill="#f7f4ec" d="M166 178c19-39 49-59 90-59s71 20 90 59c-22-14-52-21-90-21s-68 7-90 21Z"/>
+  <path fill="#f7f4ec" d="M201 257h110c21 0 38 17 38 38s-17 38-38 38H201c-21 0-38-17-38-38s17-38 38-38Z"/>
+  <path fill="#0f5f6f" d="M221 288h70v22h-70z"/>
+</svg>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0f5f6f">
+    <meta name="description" content="PWA de frases orales en japones para viaje, pensada para hispanohablantes.">
+    <title>Japones de Viaje</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">20 dias en Japon</p>
+          <h1>Japones de Viaje</h1>
+        </div>
+        <button class="install-button" id="installButton" type="button" hidden>
+          Instalar
+        </button>
+      </header>
+
+      <main>
+        <section class="search-panel" aria-label="Buscar frases">
+          <label class="search-box" for="searchInput">
+            <span aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" autocomplete="off" placeholder="Buscar hotel, tren, mesa...">
+          </label>
+          <div class="quick-actions" aria-label="Filtros">
+            <button class="filter-pill is-active" id="essentialsToggle" type="button" aria-pressed="true">
+              Esenciales
+            </button>
+            <button class="filter-pill" id="favoritesToggle" type="button" aria-pressed="false">
+              Favoritos
+            </button>
+          </div>
+        </section>
+
+        <nav class="category-tabs" id="categoryTabs" aria-label="Categorias de frases"></nav>
+
+        <section class="status-strip" aria-live="polite">
+          <span id="resultCount">0 frases</span>
+          <span id="voiceStatus">Comprobando voz japonesa...</span>
+        </section>
+
+        <section class="phrase-list" id="phraseList" aria-label="Frases de viaje"></section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

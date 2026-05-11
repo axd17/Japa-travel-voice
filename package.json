@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "serve": "node scripts/serve-local.mjs",
+    "generate:audios": "node scripts/generate-audio-google.mjs",
+    "generate:audios:edge": "node scripts/generate-audio-edge.mjs",
+    "generate:audios:openai": "node scripts/generate-audio-openai.mjs"
+  },
+  "dependencies": {
+    "@travisvn/edge-tts": "^1.0.2"
+  }
+}
